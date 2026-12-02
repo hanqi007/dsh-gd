@@ -1,5 +1,23 @@
 # dsh-gd
 
+<p align="left">
+  <a href="./README.en.md"><b>EN</b></a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/hanqi007?tab=followers">关注我们</a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/hanqi007/dsh-gd"><img src="https://img.shields.io/github/stars/hanqi007/dsh-gd?style=flat-square&logo=github&label=GitHub" height="18" alt="GitHub"></a>
+</p>
+
+<details>
+<summary>🌐 语言 / Language</summary>
+
+- [简体中文](./README.md)  ← 当前
+- [English](./README.en.md)
+
+</details>
+
+---
+
 DSH 启动动画（**星布谷地**）：一座漂浮在星海上的小岛——草地、树影、亮着灯的小屋、四颗缓慢漂移的小星球，
 标题浮现后揭幕。全部原创内联 SVG + CSS 绘制，不含任何截图、视频或外部素材。
 
